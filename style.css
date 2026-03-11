@@ -1,0 +1,181 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e6e6e6;
+  font-family: tektur, sans-serif;
+}
+
+/* MAIN CONTAINER */
+.calculator {
+  width: 380px;
+  max-width: 95vw;
+  background: linear-gradient(145deg, #161b21, #1c222a);
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* HISTORY LINE */
+.hist1 {
+  color: #828a93;
+  height: 40px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 0 20px;
+  font-size: 14px;
+}
+
+.hist1 p:hover {
+  color: white;
+  cursor: pointer;
+}
+
+/* CURRENT DISPLAY */
+.current {
+  color: white;
+  height: 90px;
+  text-align: right;
+  line-height: 90px;
+  padding: 0 20px 10px 20px;
+  font-size: 3rem;
+  border-bottom: 6px solid #f318ad;
+  overflow-x: auto;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.current::-webkit-scrollbar {
+  display: none;
+}
+
+/* TOP BUTTON ROW */
+.btnRow1 {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  background-color: #212a35;
+}
+
+.btnRow1 button {
+  width: auto;
+}
+
+/* ANS BUTTON */
+.ansNow {
+  width: 90px;
+  height: 40px;
+  padding: 4px 10px;
+  font-size: 14px;
+  margin-left: auto;
+  background: transparent;
+  color: #937ce6;
+  border: 3px solid #937ce6;
+  border-radius: 20px;
+}
+
+.ansNow:hover {
+  color: palevioletred;
+  border-color: palevioletred;
+}
+
+/* BACKSPACE BUTTON */
+.backSpace {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  color: #937ce6;
+}
+
+.backSpace:hover {
+  color: palevioletred;
+}
+
+/* MAIN AREA */
+.numAndHist {
+  padding: 10px 15px 20px;
+  background-color: #212a35;
+}
+
+/* BUTTON SIDE */
+.numAndOpe {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* BUTTON BASE STYLE */
+button {
+  border: none;
+  border-radius: 16px;
+  font-size: 20px;
+  height: 70px;
+  width: 100%; /* ADD THIS */
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+  transform: scale(1.03);
+}
+
+button:active {
+  transform: scale(0.96);
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* COLORS */
+.lightGrey {
+  background: #2e3a48;
+  color: white;
+}
+
+.grey {
+  background: linear-gradient(145deg, #161b21, #1c222a);
+  color: white;
+}
+
+.blue {
+  background: #6344d4;
+  color: white;
+
+  box-shadow: inset 0 4px 10px rgba(99, 68, 212, 0.5);
+}
+
+.gradient {
+  background: linear-gradient(90deg, #a430ff, #ff2171);
+  color: white;
+
+  box-shadow: inset 0 4px 10px rgba(255, 33, 113, 0.5);
+}
+
+/* BRACKET BUTTONS */
+.openingBrac,
+.closingBrac {
+  background: #2e3a48;
+  color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .numAndHist {
+    flex-direction: column;
+  }
+
+  .numAndOpe {
+    width: 100%;
+  }
+}

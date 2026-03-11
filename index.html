@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap");
+    </style>
+    <title>calculator</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <div class="display">
+          <div class="hist1" data-type="history"><p></p></div>
+          <div class="current"></div>
+        </div>
+        <div class="btnRow1">
+          <button  class="ansNow2" data-type="hist"></button>
+          <button class="backSpace" data-type="backspace">
+            <i class="fa-solid fa-delete-left"></i>
+          </button>
+        </div>
+        <div class="numAndHist">
+          <div class="numAndOpe">
+            <button class="btnCSS lightGrey fontsize" data-type="clear">C</button>
+            <button class="openingBrac lightGrey fontsize" data-type="brackets" data-value="(">(</button>
+            <button class="closingBrac lightGrey fontsize" data-type="brackets" data-value=")">)</button>
+            <button class="btnCSS blue fontsize" data-type="operator" data-value="/">/</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="7">7</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="8">8</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="9">9</button>
+            <button class="btnCSS blue fontsize" data-type="operator" data-value="*">x</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="4">4</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="5">5</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="6">6</button>
+            <button class="btnCSS blue fontsize" data-type="operator" data-value="-">-</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="1">1</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="2">2</button>
+            <button class="btnCSS grey fontsize" data-type="number" data-value="3">3</button>
+            <button class="btnCSS blue fontsize" data-type="operator" data-value="+">+</button>
+            <button class="negative btnCSS grey fontsize" data-type="action" data-action="toggle-sign">+/-</button>
+            <button class="zero btnCSS grey fontsize" data-type="number" data-value="0">0</button>
+            <button class="decimal btnCSS grey fontsize" data-type="decimal" data-value=".">.</button>
+            <button class="equals btnCSS gradient fontsize" data-type="equals">=</button>
+          </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
